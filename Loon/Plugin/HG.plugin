@@ -48,10 +48,10 @@ DOMAIN-SUFFIX,dig.bdurl.net,REJECT
 
 # ============ 附：整域暴力验证（默认关闭，逐条试，试完务必删）============
 # 若上面三档都无效，取消下面某一条注释单独测，确认广告到底走不走该域
-# DOMAIN-KEYWORD,zijieapi.com,REJECT
-# DOMAIN-KEYWORD,snssdk,REJECT
-# DOMAIN-KEYWORD,toutiao,REJECT
-# DOMAIN-KEYWORD,pangolin,REJECT
+DOMAIN-KEYWORD,zijieapi.com,REJECT
+DOMAIN-KEYWORD,snssdk,REJECT
+DOMAIN-KEYWORD,toutiao,REJECT
+DOMAIN-KEYWORD,pangolin,REJECT
 
 # ============================================================
 # 三档全开仍无效的备选方向
